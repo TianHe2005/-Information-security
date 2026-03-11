@@ -1,0 +1,708 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|c:\\users\\zjr\\desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\create.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:create.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\create.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:create.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\new.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:new.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\new.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:new.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_shouquan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:safe_shouquan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\fangwen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:fangwen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\fangwen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:fangwen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\new.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:new.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\macsecuritypolicy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:macsecuritypolicy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\access control.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:access control.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\securableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:securableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\anquancelue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:anquancelue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\xiton_add.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:xiton_add.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\xiton_add.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:xiton_add.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\securitylabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:securitylabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\xiton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:xiton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\xiton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:xiton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_shouquan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:safe_shouquan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_add.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:safe_add.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_access.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:safe_access.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\forget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:forget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\xiugai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:xiugai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A624358D-FD8A-4CF7-9FA3-2170E997F10F}|..\\\u670D\u52A1\u5668\\\u670D\u52A1\u5668.csproj|c:\\users\\zjr\\desktop\\cs\\\u670D\u52A1\u5668\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_shouquan.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:safe_shouquan.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_access.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:safe_access.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_access.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:safe_access.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_add.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:safe_add.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\anquancelue.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:anquancelue.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\anquancelue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:anquancelue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\macsecuritypolicyinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:macsecuritypolicyinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\xiton.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:xiton.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}|\u4FE1\u606F\u5B89\u5168.csproj|solutionrelative:form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A624358D-FD8A-4CF7-9FA3-2170E997F10F}|..\\\u670D\u52A1\u5668\\\u670D\u52A1\u5668.csproj|c:\\users\\zjr\\desktop\\cs\\\u670D\u52A1\u5668\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "safe_shouquan.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_shouquan.cs",
+              "RelativeDocumentMoniker": "safe_shouquan.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_shouquan.cs",
+              "RelativeToolTip": "safe_shouquan.cs",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAlwNgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:08:40.503Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "new.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\new.cs",
+              "RelativeDocumentMoniker": "new.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\new.cs",
+              "RelativeToolTip": "new.cs",
+              "ViewState": "AgIAAL0BAAAAAAAAAAAAAGABAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T13:07:18.307Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form4.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Form4.cs",
+              "RelativeDocumentMoniker": "Form4.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Form4.cs",
+              "RelativeToolTip": "Form4.cs",
+              "ViewState": "AgIAALgAAAAAAAAAAAAlwMsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T02:08:14.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAANYAAAAAAAAAAAAnwOcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T02:05:19.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:22:41.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAABQEAAAAAAAAAAAuwB8EAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T12:39:29.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form2.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Form2.cs",
+              "RelativeDocumentMoniker": "Form2.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Form2.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Form2.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T08:44:34.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form3.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Form3.cs",
+              "RelativeDocumentMoniker": "Form3.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Form3.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Form3.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:17:24.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Form3.cs",
+              "RelativeDocumentMoniker": "Form3.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Form3.cs",
+              "RelativeToolTip": "Form3.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAtwL4CAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:59:13.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form4.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Form4.cs",
+              "RelativeDocumentMoniker": "Form4.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Form4.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Form4.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T02:43:32.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Access Control.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Access Control.cs",
+              "RelativeDocumentMoniker": "Access Control.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Access Control.cs",
+              "RelativeToolTip": "Access Control.cs",
+              "ViewState": "AgIAAE8BAAAAAAAAAAAEwAECAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T11:43:25.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "fangwen.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\fangwen.cs",
+              "RelativeDocumentMoniker": "fangwen.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\fangwen.cs",
+              "RelativeToolTip": "fangwen.cs",
+              "ViewState": "AgIAAN0AAAAAAAAAAAAIwOYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T12:51:06.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "fangwen.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\fangwen.cs",
+              "RelativeDocumentMoniker": "fangwen.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\fangwen.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "fangwen.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T10:35:55.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "create.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\create.cs",
+              "RelativeDocumentMoniker": "create.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\create.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "create.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T12:42:52.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Form2.cs",
+              "RelativeDocumentMoniker": "Form2.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Form2.cs",
+              "RelativeToolTip": "Form2.cs",
+              "ViewState": "AgIAAPcAAAAAAAAAAAAgwP8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T02:43:38.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form6.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Form6.cs",
+              "RelativeDocumentMoniker": "Form6.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Form6.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Form6.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:17:21.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "create.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\create.cs",
+              "RelativeDocumentMoniker": "create.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\create.cs",
+              "RelativeToolTip": "create.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAcwBwBAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T12:42:54.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "new.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\new.cs",
+              "RelativeDocumentMoniker": "new.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\new.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "new.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T04:30:44.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MACSecurityPolicy.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\MACSecurityPolicy.cs",
+              "RelativeDocumentMoniker": "MACSecurityPolicy.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\MACSecurityPolicy.cs",
+              "RelativeToolTip": "MACSecurityPolicy.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAiwJkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:40:13.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "new.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\new.Designer.cs",
+              "RelativeDocumentMoniker": "new.Designer.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\new.Designer.cs",
+              "RelativeToolTip": "new.Designer.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAowD4AAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T13:14:46.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "xiton_add.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\xiton_add.cs",
+              "RelativeDocumentMoniker": "xiton_add.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\xiton_add.cs",
+              "RelativeToolTip": "xiton_add.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAjwDIAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T12:10:05.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "anquancelue.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\anquancelue.cs",
+              "RelativeDocumentMoniker": "anquancelue.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\anquancelue.cs",
+              "RelativeToolTip": "anquancelue.cs",
+              "ViewState": "AgIAAL0CAAAAAAAAAAAMwMwCAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T13:26:52.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "xiton_add.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\xiton_add.cs",
+              "RelativeDocumentMoniker": "xiton_add.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\xiton_add.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "xiton_add.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T12:23:10.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SecurableObject.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\SecurableObject.cs",
+              "RelativeDocumentMoniker": "SecurableObject.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\SecurableObject.cs",
+              "RelativeToolTip": "SecurableObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:30:21.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SecurityLabel.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\SecurityLabel.cs",
+              "RelativeDocumentMoniker": "SecurityLabel.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\SecurityLabel.cs",
+              "RelativeToolTip": "SecurityLabel.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T02:59:06.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "xiton.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\xiton.cs",
+              "RelativeDocumentMoniker": "xiton.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\xiton.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "xiton.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T12:09:12.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "safe_shouquan.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_shouquan.cs",
+              "RelativeDocumentMoniker": "safe_shouquan.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_shouquan.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "safe_shouquan.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T12:30:12.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "xiton.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\xiton.cs",
+              "RelativeDocumentMoniker": "xiton.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\xiton.cs",
+              "RelativeToolTip": "xiton.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAlwJ0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T12:26:43.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Subject.cs",
+              "RelativeDocumentMoniker": "Subject.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Subject.cs",
+              "RelativeToolTip": "Subject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T09:33:24.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "safe_add.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_add.cs",
+              "RelativeDocumentMoniker": "safe_add.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_add.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "safe_add.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T08:49:46.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "safe_access.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_access.cs",
+              "RelativeDocumentMoniker": "safe_access.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_access.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "safe_access.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T12:23:08.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "forget.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\forget.cs",
+              "RelativeDocumentMoniker": "forget.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\forget.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "forget.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T03:33:26.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "xiugai.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\xiugai.cs",
+              "RelativeDocumentMoniker": "xiugai.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\xiugai.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "xiugai.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T12:23:09.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "safe_shouquan.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_shouquan.Designer.cs",
+              "RelativeDocumentMoniker": "safe_shouquan.Designer.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_shouquan.Designer.cs",
+              "RelativeToolTip": "safe_shouquan.Designer.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAIwE4AAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:20:51.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u670D\u52A1\u5668\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\\u670D\u52A1\u5668\\Form1.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u670D\u52A1\u5668\\Form1.cs",
+              "RelativeToolTip": "..\\\u670D\u52A1\u5668\\Form1.cs",
+              "ViewState": "AgIAAGsGAAAAAAAAAAAiwG8GAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T02:58:11.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "safe_add.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_add.cs",
+              "RelativeDocumentMoniker": "safe_add.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_add.cs",
+              "RelativeToolTip": "safe_add.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAIA4wCYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T08:51:22.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "anquancelue.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\anquancelue.Designer.cs",
+              "RelativeDocumentMoniker": "anquancelue.Designer.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\anquancelue.Designer.cs",
+              "RelativeToolTip": "anquancelue.Designer.cs",
+              "ViewState": "AgIAAPcAAAAAAAAAAAAmwAcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T12:14:19.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "safe_access.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_access.Designer.cs",
+              "RelativeDocumentMoniker": "safe_access.Designer.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_access.Designer.cs",
+              "RelativeToolTip": "safe_access.Designer.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAIwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T12:45:35.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "safe_access.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_access.cs",
+              "RelativeDocumentMoniker": "safe_access.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\safe_access.cs",
+              "RelativeToolTip": "safe_access.cs",
+              "ViewState": "AgIAAMUAAAAAAAAAAAAlwNEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T09:04:18.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "anquancelue.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\anquancelue.cs",
+              "RelativeDocumentMoniker": "anquancelue.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\anquancelue.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "anquancelue.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:54:40.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "MACSecurityPolicyInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\MACSecurityPolicyInitializer.cs",
+              "RelativeDocumentMoniker": "MACSecurityPolicyInitializer.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\MACSecurityPolicyInitializer.cs",
+              "RelativeToolTip": "MACSecurityPolicyInitializer.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T12:28:19.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "xiton.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\xiton.Designer.cs",
+              "RelativeDocumentMoniker": "xiton.Designer.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\xiton.Designer.cs",
+              "RelativeToolTip": "xiton.Designer.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAcwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:17:43.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Form6.cs",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Form6.cs",
+              "RelativeDocumentMoniker": "Form6.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u4FE1\u606F\u5B89\u5168\\Form6.cs",
+              "RelativeToolTip": "Form6.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAUwLUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T12:24:21.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\zjr\\Desktop\\cs\\\u670D\u52A1\u5668\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\\u670D\u52A1\u5668\\Form1.cs",
+              "ToolTip": "C:\\Users\\zjr\\Desktop\\cs\\\u670D\u52A1\u5668\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\\u670D\u52A1\u5668\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T11:35:38.131Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

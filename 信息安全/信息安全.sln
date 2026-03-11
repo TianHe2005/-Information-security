@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "信息安全", "信息安全.csproj", "{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "服务器", "..\服务器\服务器.csproj", "{A624358D-FD8A-4CF7-9FA3-2170E997F10F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCC670F0-4802-405B-B8A3-A63DA9EC64B9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A624358D-FD8A-4CF7-9FA3-2170E997F10F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A624358D-FD8A-4CF7-9FA3-2170E997F10F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A624358D-FD8A-4CF7-9FA3-2170E997F10F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A624358D-FD8A-4CF7-9FA3-2170E997F10F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {96AFE7E4-0F5C-4228-946A-1046E54001F2}
+	EndGlobalSection
+EndGlobal
